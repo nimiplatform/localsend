@@ -1,0 +1,78 @@
+schema_version: 2
+manifest_role: submitted-input
+profile: standalone
+app_id: io.github.nimiplatform.localsend
+public_slug: localsend
+carriers:
+  - managed-web
+  - web
+routing_mode: spa
+surface_tone: auto
+access_mode: guest-preview
+locales:
+  en:
+    display_name: LocalSend
+    summary: Zero-cloud LAN transfer studio with interactive SVG peer radar, Web Crypto SHA-256 verification, Quick Save and 6-digit PIN receive inbox, pairing QR codes, .localsend.json portability, and an on-demand AI Transfer Organizer.
+  zh:
+    display_name: LocalSend 局域网传输工作台
+    summary: 零云端局域网传输工作台，内置交互式 SVG 局域网雷达、真实 Web Crypto SHA-256 校验、快速保存与 6 位 PIN 审批箱、配对二维码、.localsend.json 导入导出与按需 AI 传输整理助手。
+app_access:
+  - runtime.consume
+  - integration.provide
+ai_slots:
+  - slot_id: transfer_organizer
+    capability_contract: text.generate
+    label: AI Transfer Organizer
+    description: Organizes multi-file drops into clean normalized filenames, recommends the best nearby LAN peer, and drafts transfer receipt notes on demand.
+    required: false
+remote_access:
+  mode: direct
+storage_policy:
+  kind: nimi-mediated-default
+build:
+  output_dir: dist/renderer
+  build_command: pnpm run build
+  test_command: pnpm run test:app
+  targets:
+    desktop-universal:
+      payload_path: dist/renderer
+      runtime_entry: payload/index.html
+      build_command: pnpm run build
+    web:
+      payload_path: dist-web
+      runtime_entry: payload/index.html
+      build_command: pnpm run build:web
+local_development:
+  electron:
+    renderer_origin: http://127.0.0.1:4529
+  web:
+    command: pnpm run dev:web
+    local_port: 4529
+safety_profile:
+  intended_audience: general
+  content_descriptors: []
+  ai:
+    direct_interaction: true
+    interaction_notice: present
+    risk_features: []
+    subject_notice: not-applicable
+    outputs:
+      - modality: text
+        exposure: exportable
+        publication_control: not-applicable
+        in_product_notice: present
+        export_visible_marking: absent
+        machine_readable_marking: absent
+  data_practices:
+    publisher_direct_external_network: false
+    telemetry: []
+    third_party_account: none
+    user_content_sharing: none
+    commercial_features: []
+    sensitive_data_categories: []
+  high_impact_decision_uses: []
+metadata:
+  icon: assets/icon.png
+  author: Tien Nam Do (localsend/localsend) and contributors; Nimi adaptation contributors
+  homepage_url: https://github.com/nimiplatform/localsend
+  support_url: https://github.com/nimiplatform/localsend/issues

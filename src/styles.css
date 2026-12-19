@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --ls-bg: #f3f8f7;
+  --ls-surface: #ffffff;
+  --ls-surface-muted: #ebf3f1;
+  --ls-surface-hover: #e1eeeb;
+  --ls-border: #d5e4e1;
+  --ls-border-strong: #b6d0cb;
+  --ls-text: #0f2422;
+  --ls-text-muted: #4b6865;
+  --ls-teal: #00796b;
+  --ls-teal-hover: #006458;
+  --ls-teal-bright: #0d9488;
+  --ls-teal-soft: #e0f4f1;
+  --ls-teal-border: #99d8cf;
+  --ls-emerald: #059669;
+  --ls-emerald-soft: #e6f7f0;
+  --ls-amber: #b45309;
+  --ls-amber-soft: #fef3c7;
+  --ls-rose: #be123c;
+  --ls-rose-soft: #ffe4e6;
+  --ls-radar-bg: #eef7f5;
+  --ls-radar-ring: #b7dad4;
+}
+
+.ls-dark {
+  --ls-bg: #0a1212;
+  --ls-surface: #111d1d;
+  --ls-surface-muted: #162626;
+  --ls-surface-hover: #1c3130;
+  --ls-border: #203736;
+  --ls-border-strong: #2d4c4a;
+  --ls-text: #e7f4f2;
+  --ls-text-muted: #8fb0ac;
+  --ls-teal: #2dd4bf;
+  --ls-teal-hover: #14b8a6;
+  --ls-teal-bright: #5eead4;
+  --ls-teal-soft: #112f2d;
+  --ls-teal-border: #1e5652;
+  --ls-emerald: #34d399;
+  --ls-emerald-soft: #0f2e24;
+  --ls-amber: #fbbf24;
+  --ls-amber-soft: #2e240f;
+  --ls-rose: #fb7185;
+  --ls-rose-soft: #31151d;
+  --ls-radar-bg: #0d1818;
+  --ls-radar-ring: #1f3c3a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--ls-bg);
+  color: var(--ls-text);
+  font-family:
+    'Segoe UI Variable Display',
+    'Inter',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes ls-radar-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ls-pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.65;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.ls-radar-sweep {
+  transform-origin: 180px 180px;
+  animation: ls-radar-spin 9s linear infinite;
+}
+
+.ls-radar-pulse {
+  transform-origin: 180px 180px;
+  animation: ls-pulse-ring 3.2s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ls-radar-sweep,
+  .ls-radar-pulse {
+    animation: none;
+  }
+}

@@ -1,24 +1,18 @@
-.idea
+# Dependencies & caches
+node_modules/
+.vite/
+.pnpm-store/
 
-# Pub workspace resolution output
-/.dart_tool/
+# Build outputs
+dist/
+dist-web/
+coverage/
+*.nimiapp
 
-# Rust workspace build output
-/target/
+# Local Nimi runtime/verification scratch
+.nimi/local/
 
-# Linux AppImage
-/app/AppDir
-/app/appimage-build
-
-.refena_inspector/
-
-/secrets
-
-# FVM Version Cache
-.fvm/
-
-# macOS
+# OS & editor noise
 .DS_Store
-
-# Generated at build time by makepri (see support/scripts/compile_windows_msix_helper.ps1)
-/support/build/msix/content/resources.pri
+Thumbs.db
+*.log
