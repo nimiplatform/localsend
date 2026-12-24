@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [localsend/localsend](https://github.com/localsend/localsend)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # LocalSend (Nimi v2 Standalone Adaptation)
 
 Zero-cloud, local-first **LAN Transfer & Encrypted Drop Studio** adapted from upstream [localsend/localsend](https://github.com/localsend/localsend) (baseline commit `c9c3e3f`, Apache-2.0 License) for Nimi (`managed-web` + `web`).

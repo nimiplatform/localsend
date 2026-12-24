@@ -37,6 +37,6 @@ When connected to Nimi Runtime, LocalSend passively provides the read-only integ
 
 ## Help & Upstream Project
 
-- LocalSend Nimi adaptation & issue tracker: https://github.com/nimiplatform/localsend/issues
+- [Nimi fork](https://github.com/nimiplatform/localsend) · [Report an issue](https://github.com/nimiplatform/nimi/issues)
 - Upstream LocalSend project (Apache-2.0 License): https://github.com/localsend/localsend
 - Official LocalSend protocol documentation: https://github.com/localsend/protocol
